@@ -1,0 +1,90 @@
+/* La Laguna Somiedo · «La montaña y su laguna» · variables y base.
+   Contrato con Lugar 3D: estas variables las define la Web y Lugar SOLO las lee (--fondo, --superficie, --texto,
+   --texto-suave, --marca, --acento, --linea, --letra-titular, --letra-texto, --letra-cifras). #lugar es una sección
+   oscura: aquí se redefinen dentro de #lugar las de texto para fondo oscuro.
+   Concepto: tinta sobre papel + agua. La marca es la tinta (el logo es negro sobre blanco y no tiene color); el único
+   acento es el azul del agua del Lago del Valle, MEDIDO en una foto suya del lago (Portada-Laguna-Somiedo.jpeg, mediana
+   de 35.000 píxeles de agua: #6398C5; cuartil oscuro #4481AD). Contraste comprobado con scripts/paleta.mjs. */
+:root {
+  --fondo: #F1F0EA;            /* papel: blanco roto, apenas cálido */
+  --fondo-2: #E7E6DF;          /* tramo alterno */
+  --superficie: #FAF9F6;       /* fichas y cajas */
+  --texto: #15181A;            /* tinta */
+  --texto-suave: #4A5055;
+  --marca: #15181A;            /* la tinta del logo */
+  --agua: #6398C5;             /* el agua del lago, medida (rellenos y reflejos, nunca texto) */
+  --agua-oscura: #4481AD;      /* cuartil oscuro del agua: líneas y ríos del mapa */
+  --acento: #2B6491;           /* botón principal: el agua oscurecida lo justo para llevar texto blanco */
+  --acento-fuerte: #1F4F75;
+  --acento-texto: #285C86;     /* enlaces y foco sobre el papel */
+  --sobre-acento: #FFFFFF;
+  --foco: #285C86;
+  --linea: #CBC9C0;
+  --linea-fuerte: #9C9A92;
+  --apagado: #8D9195;          /* bordes de lo que no encaja en el elector (no es texto) */
+  --letra-titular: "Italiana", "Italiana reserva", Georgia, serif;
+  --letra-texto: "Urbanist", "Urbanist reserva", Arial, sans-serif;
+  --letra-cifras: "Urbanist", "Urbanist reserva", Arial, sans-serif;
+  --cabecera: 64px;
+  --env: min(1240px, calc(100vw - 2 * var(--margen)));
+  --margen: clamp(16px, 4vw, 48px);
+  --radio: 4px;                /* un solo radio: fotos, fichas, campos. Botones y mandos: píldora (999px) */
+  --onda: cubic-bezier(.22, .8, .24, 1);
+  color-scheme: light;
+}
+/* la noche: el jacuzzi y el 3D (#lugar) */
+.noche, #lugar {
+  --fondo: #0E171E;
+  --fondo-2: #13202A;
+  --superficie: #182833;
+  --texto: #ECEFF0;
+  --texto-suave: #AAB6BE;
+  --marca: #ECEFF0;
+  --acento: #8DBBDF;
+  --acento-fuerte: #B3D3EC;
+  --acento-texto: #9CC6E6;
+  --sobre-acento: #0E171E;
+  --foco: #9CC6E6;
+  --linea: #2C3C48;
+  --linea-fuerte: #4B5E6C;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overflow-x: clip; scroll-padding-top: calc(var(--cabecera) + 8px); }
+body {
+  margin: 0; background: var(--fondo); color: var(--texto);
+  font: 400 1.0625rem/1.6 var(--letra-texto);
+  font-feature-settings: "kern", "liga";
+  overflow-x: clip;
+}
+img, svg, video, canvas { display: block; max-width: 100%; }
+img { height: auto; }
+picture { display: block; }
+h1, h2, h3, h4 { margin: 0; font-weight: 400; line-height: 1.1; text-wrap: balance; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: var(--acento-texto); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+ul, ol { margin: 0; padding: 0; }
+.cifra { font-family: var(--letra-cifras); font-variant-numeric: tabular-nums lining-nums; }
+.vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.env { width: var(--env); margin-inline: auto; }
+[hidden] { display: none !important; }
+.ico { width: 24px; height: 24px; fill: currentColor; flex: none; }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* el foco del teclado: dos ondas, como el anillo que deja una gota en el agua (PLIEGO §5 bis) */
+:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 7px var(--fondo), 0 0 0 8px color-mix(in srgb, var(--foco) 55%, transparent);
+  border-radius: max(var(--radio), 6px);
+}
+.saltar { position: absolute; left: 12px; top: -60px; z-index: 50; background: var(--texto); color: var(--fondo); padding: 10px 16px; border-radius: 999px; }
+.saltar:focus { top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+}

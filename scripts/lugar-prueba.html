@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Prueba del módulo lugar · La Laguna Somiedo</title>
+<!-- Página de prueba del agente Lugar 3D (no es parte de la web): solo el módulo «De casa al Lago del Valle», con las
+     variables reales de css/base.css. Servir la carpeta de la web (python -m http.server 8994) y abrir
+     http://localhost:8994/scripts/lugar-prueba.html   Parámetros: ?fps · ?ligera · ?hora=21:30 · ?fecha=2026-12-21 ·
+     ?sin-webgl (plan B) · ?lugar=3d (fuerza el 3D en un navegador automatizado; NO usarlo con WebGL de verdad en pruebas). -->
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/lugar.css">
+<style>
+  .relleno { height: 110vh; display: grid; place-items: center; color: var(--texto-suave); }
+  #lugar { background: var(--fondo); color: var(--texto); padding-block: 72px 48px; }
+  #lugar h2, #lugar .entrada { width: var(--env); margin: 0 auto; }
+  #lugar h2 { font-family: var(--letra-titular); font-weight: 400; font-size: clamp(2rem, 5vw, 3.6rem); margin-bottom: .4rem; }
+  #lugar .entrada { color: var(--texto-suave); margin-bottom: 2rem; }
+</style>
+<script src="../js/ahora.js" defer></script>
+<script src="../js/lugar.js" defer></script>
+</head>
+<body>
+  <div class="relleno">(arriba: el resto de la web)</div>
+  <section id="lugar">
+    <h2>De casa al Lago del Valle</h2>
+    <p class="entrada">Texto de entrada de la sección (lo escribe Web).</p>
+    <div data-modulo="lugar"><div class="respaldo"><p>Respaldo de Web (sin JS): la senda de 6,8 km de La Laguna al Lago del Valle.</p></div></div>
+  </section>
+  <div class="relleno" id="despues"><a href="#despues">(abajo: Desde casa)</a></div>
+  <script>
+    addEventListener('DOMContentLoaded', function () {
+      var el = document.querySelector('[data-modulo="lugar"]');
+      var movimiento = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.__lugar = window.Laguna.lugar.montar(el, { movimiento: movimiento, densidad: 'laguna', webgl: true });
+    });
+  </script>
+</body>
+</html>

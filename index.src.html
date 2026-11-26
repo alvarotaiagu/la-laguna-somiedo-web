@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Propuesta de web para Apartamentos Rurales La Laguna Somiedo y La Casina del Fontán (Valle de Lago, Somiedo).
+     No la han encargado: maqueta local, sin publicar. Se edita este *.src.html; index.html lo genera construir.mjs. -->
+<title>La Laguna Somiedo · Apartamentos rurales en Valle de Lago, Somiedo</title>
+<meta name="description" content="Ocho apartamentos rurales en dos casas de piedra de Valle de Lago (Somiedo, Asturias), a la puerta de la senda del Lago del Valle. Jacuzzi exterior en cada casa.">
+<meta property="og:title" content="La Laguna Somiedo · Apartamentos rurales">
+<meta property="og:description" content="Dos casas de piedra en Valle de Lago, ocho apartamentos y el Lago del Valle a pie desde la puerta.">
+<!--parte:partes/cabeza.html-->
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!--parte:partes/iconos.html-->
+<!--parte:partes/rotulo.svg-->
+<!--parte:partes/cabecera.html-->
+
+<main id="contenido">
+
+  <!-- 1. PORTADA: la montaña y su laguna. El dibujo del logo, redibujado en vector, y su reflejo en un agua que se ondula
+       (js/portada.js). Respaldo (sin JS, movimiento reducido, versión sobria): el mismo reflejo, quieto. -->
+  <section class="portada" id="portada" aria-labelledby="t-portada">
+    <div class="portada__lago" data-modulo="portada">
+      <h1 class="portada__h" id="t-portada">
+        <span class="vh">La Laguna Somiedo. Apartamentos rurales en Valle de Lago, Somiedo.</span>
+<!--escena-->
+      </h1>
+      <div class="portada__agua" id="agua">
+        <div class="portada__reflejo" aria-hidden="true">
+          <svg viewBox="<!--escena-vb-->" focusable="false"><use href="#dibujo"/></svg>
+        </div>
+        <div class="portada__velo" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="env portada__pie">
+      <p class="portada__sub"><span class="portada__eti">Apartamentos rurales</span> Dos casas de piedra en Valle de Lago, con el Lago del Valle a <span class="cifra">{{KM_LAGO}} km</span> a pie desde la puerta.</p>
+      <p class="portada__acc">
+        <a class="btn btn--acento" href="#reservar">Ver fechas</a>
+        <a class="btn btn--linea" href="#apartamentos">Los ocho apartamentos</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- 2. LAS DOS CASAS: las fachadas nítidas, grandes, justo debajo de la portada -->
+  <section class="casas" id="casas" aria-labelledby="t-casas">
+<!--casas-->
+  </section>
+
+  <!-- 3. ¿CUÁL VAS A ELEGIR? el elector y las fichas -->
+  <section class="aptos" id="apartamentos" aria-labelledby="t-aptos">
+    <div class="env">
+      <h2 class="sec-tit" id="t-aptos">¿Cuál vas a elegir?</h2>
+      <p class="sec-sub">Ocho apartamentos, cuatro en cada casa. Toca lo que necesitas y se quedan encendidos los que lo tienen.</p>
+<!--elector-->
+<!--apartamentos-->
+<!--vistazo-->
+<!--comun-->
+    </div>
+  </section>
+
+  <!-- 4. EL JACUZZI (de noche) -->
+  <section class="jacuzzi noche" id="jacuzzi" aria-labelledby="t-jacuzzi">
+<!--jacuzzi-->
+  </section>
+
+  <!-- 5. PARA COMPLETAR -->
+  <section class="extras" id="extras" aria-labelledby="t-extras">
+    <div class="env">
+      <h2 class="sec-tit" id="t-extras">Para completar</h2>
+      <p class="sec-sub">Se eligen al reservar, en su web. Los precios son los que publica la casa.</p>
+<!--extras-->
+    </div>
+  </section>
+
+  <!-- 6. DE CASA AL LAGO DEL VALLE: el 3D (módulo del agente Lugar 3D; aquí solo el hueco y su respaldo) -->
+  <section class="lugar" id="lugar" aria-labelledby="t-lugar">
+    <div class="env lugar__cab">
+      <h2 class="sec-tit" id="t-lugar">De casa al Lago del Valle</h2>
+      <p class="sec-sub">La senda real, valle arriba: <span class="cifra">{{KM_LAGO}} km</span> y <span class="cifra">{{SUBIDA_LAGO}} m</span> de subida desde la puerta hasta el lago glaciar más grande de Asturias.</p>
+    </div>
+    <div data-modulo="lugar">
+<!--lugar-respaldo-->
+    </div>
+  </section>
+
+  <!-- 7. DESDE CASA -->
+  <section class="dist" id="distancias" aria-labelledby="t-dist">
+    <div class="env">
+      <h2 class="sec-tit" id="t-dist">Desde casa</h2>
+      <p class="sec-sub">El camino real a cada sitio: en coche por carretera y a pie por la senda. Elige uno.</p>
+<!--distancias-->
+    </div>
+  </section>
+
+  <!-- 8. SOMIEDO CON CALMA -->
+  <section class="rutas" id="rutas" aria-labelledby="t-rutas">
+    <div class="env">
+<!--rutas-->
+    </div>
+  </section>
+
+  <!-- 9. LIBRO DE VISITAS -->
+  <section class="libro" id="libro" aria-labelledby="t-libro">
+    <div class="env">
+      <h2 class="sec-tit" id="t-libro">Libro de visitas</h2>
+<!--libro-->
+    </div>
+  </section>
+
+  <!-- 10. RESERVAR -->
+  <section class="reservar" id="reservar" aria-labelledby="t-reservar">
+    <div class="env">
+      <h2 class="sec-tit" id="t-reservar">Elige fechas</h2>
+<!--reserva-->
+    </div>
+  </section>
+
+  <!-- 11. CÓMO LLEGAR Y CONTACTO -->
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+<!--contacto-->
+  </section>
+
+</main>
+
+<!--parte:partes/pie.html-->
+
+<!--datos-->
+<script src="js/ahora.js" defer></script>
+<script src="js/cielo.js" defer></script>
+<script src="js/portada.js" defer></script>
+<script src="js/distancias.js" defer></script>
+<script src="js/reserva.js" defer></script>
+<script src="js/lugar.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

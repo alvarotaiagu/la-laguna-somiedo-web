@@ -1,0 +1,63 @@
+<!-- ============ pie: el agua se queda quieta. La portada abrió con la montaña y su reflejo ondulado; el pie lo cierra con
+     el mismo dibujo y su reflejo PERFECTO, sin una onda (PLIEGO §5 bis: el objeto se completa al final) ============ -->
+<footer class="pie" id="pie">
+  <div class="pie__lago" aria-hidden="true">
+    <svg class="pie__escena" viewBox="<!--escena-vb-->" focusable="false"><use href="#dibujo"/></svg>
+    <div class="pie__agua"><svg class="pie__reflejo" viewBox="<!--escena-vb-->" focusable="false"><use href="#dibujo"/></svg></div>
+  </div>
+  <div class="env">
+    <p class="pie__frase">Valle de Lago, Somiedo.</p>
+    <div class="pie__cols">
+      <div>
+        <h2 class="pie__h">Dónde</h2>
+        <p><!--pie-donde--></p>
+        <p><a href="#contacto">Cómo llegar</a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Reservas</h2>
+        <p><!--pie-contacto--></p>
+      </div>
+      <div>
+        <h2 class="pie__h">La casa</h2>
+        <p><a href="#apartamentos">Los ocho apartamentos</a><br><a href="#jacuzzi">El jacuzzi</a><br><a href="#extras">Para completar</a><br><a href="#rutas">Somiedo con calma</a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Síguelos</h2>
+        <p><!--pie-redes--></p>
+      </div>
+    </div>
+<!--creditos-->
+    <div class="pie__legal">
+      <nav aria-label="Legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="accesibilidad.html">Accesibilidad</a><button type="button" id="abrir-cookies">Preferencias de cookies</button></nav>
+      <p><!--pie-titular--></p>
+    </div>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Sin cookies de análisis ni de publicidad: solo se guarda que has visto este aviso. El mapa es de Google y solo se carga si lo pides. <a href="cookies.html">Más información</a></p>
+  <div class="cookies__acc">
+    <button class="btn btn--acento" type="button" id="ck-si">Entendido</button>
+    <button class="btn btn--linea" type="button" id="ck-no">Solo lo necesario</button>
+  </div>
+</div>
+
+<!-- el visor de fotos: se abre por el NOMBRE de la foto, no por su puesto (checklist 11) -->
+<dialog class="visor" id="visor" aria-labelledby="visor-tit">
+  <div class="visor__in">
+    <p class="visor__tit" id="visor-tit"></p>
+    <figure class="visor__fig"><img id="visor-img" alt="" decoding="async"><figcaption id="visor-pie"></figcaption></figure>
+    <button class="visor__btn visor__ant" type="button" id="visor-ant" aria-label="Foto anterior"><svg class="ico" width="24" height="24" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-flecha" width="24" height="24"/></svg></button>
+    <button class="visor__btn visor__sig" type="button" id="visor-sig" aria-label="Foto siguiente"><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-flecha" width="24" height="24"/></svg></button>
+    <p class="visor__cuenta cifra" id="visor-cuenta" aria-live="polite"></p>
+    <button class="visor__cerrar" type="button" id="visor-cerrar"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="#i-cerrar" width="22" height="22"/></svg><span>Cerrar</span></button>
+  </div>
+</dialog>
+
+<!-- MANDO DE MAQUETA (no viaja al cliente): solo con ?revision -->
+<div class="mando" id="mando" role="group" aria-label="Dos versiones de la misma web" hidden>
+  <span class="mando__eti">Versión</span>
+  <button type="button" data-densidad="laguna" aria-pressed="true">Laguna</button>
+  <button type="button" data-densidad="sobria" aria-pressed="false">Sobria</button>
+</div>
+<!-- fin del MANDO DE MAQUETA -->

@@ -1,0 +1,50 @@
+{
+ "fuente": "Parque Natural de Somiedo (folletos PR-AS) y OpenStreetMap (ODbL); cotas: MDT25 del IGN",
+ "senderos": {
+  "valle": {
+   "ref": "PR-AS 15.1",
+   "nombre": "Ruta del Valle del Lago",
+   "citan": "Lago del Valle",
+   "osm": "relation/5373211",
+   "kmOsm": 12.89,
+   "cotaMin": 1239,
+   "cotaMax": 1573,
+   "desnivel": 334,
+   "itinerario": "Valle de Lago - Lago del Valle",
+   "dificultad": "Baja",
+   "km": 6,
+   "duracion": "2 h 30 min",
+   "pdf": "AS15_1"
+  },
+  "lagos": {
+   "ref": "PR-AS 15",
+   "nombre": "Ruta de los Lagos",
+   "citan": "Lagos de Saliencia",
+   "osm": "relation/5373049",
+   "kmOsm": 17.64,
+   "cotaMin": 1239,
+   "cotaMax": 1756,
+   "desnivel": 517,
+   "itinerario": "Alto de La Farrapona - Lagos de Saliencia - Valle de Lago",
+   "dificultad": "Media",
+   "km": 14,
+   "duracion": "4 h 30 min",
+   "pdf": "AS15"
+  },
+  "mumian": {
+   "ref": "PR-AS 11",
+   "nombre": "Ruta de la Braña de Mumián",
+   "citan": "Braña de Mumián",
+   "osm": "relation/4626763",
+   "kmOsm": 6.19,
+   "cotaMin": 976,
+   "cotaMax": 1441,
+   "desnivel": 466,
+   "itinerario": "El Llamardal - Mumián - El Coto de Buenamadre",
+   "dificultad": "Baja",
+   "km": 6.5,
+   "duracion": "2 h 15 min",
+   "pdf": "AS11"
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+  "_fuente": "ref/DATOS-LAGUNA.md (su web lalagunasomiedo.com, leída el 2026-11-26) y, donde se dice, las páginas de su web en ref/raw/pages.json. Lo que no está aquí va a PENDIENTES.md o sale como «por confirmar».",
+  "nombre": "La Laguna Somiedo",
+  "nombreLargo": "Apartamentos Rurales La Laguna Somiedo y La Casina del Fontán",
+  "web": "https://lalagunasomiedo.com/",
+  "reservar": "https://lalagunasomiedo.com/reservar/",
+  "lugar": { "calle": "Valle de Lago s/n", "pueblo": "Valle de Lago", "cp": "33840", "municipio": "Somiedo", "provincia": "Asturias" },
+  "contacto": {
+    "telefono": { "texto": "622 120 161", "tel": "+34622120161" },
+    "correo": "info@lalagunasomiedo.com",
+    "instagram": "https://www.instagram.com/lalaguna.somiedo/",
+    "facebook": "https://www.facebook.com/ApartamentosLaLaguna",
+    "tiktok": "https://www.tiktok.com/@lalagunasomiedo"
+  },
+  "anfitriones": "Plácido y Selene",
+  "titular": { "nombre": "Apartamentos Rurales La Laguna I", "nif": "71657498D", "persona": "por confirmar", "registro": "por confirmar" },
+  "casas": [
+    {
+      "id": "laguna", "nombre": "La Laguna", "foto": "casa-laguna",
+      "que": "Casa típica asturiana que mantiene la esencia rural: estructura de piedra, corredor de madera y horno de leña.",
+      "materiales": ["Piedra", "Corredor de madera", "Horno de leña"],
+      "jacuzzi": "Jacuzzi exterior en el jardín, compartido entre sus cuatro apartamentos.",
+      "mascotas": "Admite una mascota, solo en El Bogadeiro."
+    },
+    {
+      "id": "fontan", "nombre": "La Casina del Fontán", "foto": "casa-fontan",
+      "que": "Antigua casa de labranza de dos plantas, con su establo, rehabilitada por sus dueños hace más de dos décadas.",
+      "materiales": ["Piedra", "Madera", "Antiguo establo"],
+      "jacuzzi": "Jacuzzi exterior en el jardín, compartido entre sus cuatro apartamentos.",
+      "mascotas": "No admite mascotas."
+    }
+  ],
+  "comun": [
+    { "icono": "cocina", "nombre": "Cocina equipada", "detalle": "Vitrocerámica, nevera con congelador, microondas con grill, tostador, exprimidor y batidora" },
+    { "icono": "tele", "nombre": "Televisión de 42\"", "detalle": "Smart TV en El Bogadeiro, La Toya y El Regueiro" },
+    { "icono": "rituals", "nombre": "Amenities Rituals", "detalle": "Y secador de pelo en todos" },
+    { "icono": "lenceria", "nombre": "Lencería", "detalle": "Ropa de cama y de baño" },
+    { "icono": "wifi", "nombre": "Wifi", "detalle": "En los ocho apartamentos" },
+    { "icono": "calefaccion", "nombre": "Calefacción incluida", "detalle": "Radiadores, del 1 de octubre al 31 de mayo" }
+  ],
+  "apartamentos": [
+    {
+      "id": "laguna", "casa": "laguna", "nombre": "La Laguna",
+      "que": "Paredes de piedra y una situación privilegiada respecto al corredor, que le da una identidad única.",
+      "camas": [135], "plazas": 2, "plazasConfirmadas": false, "bano": "Baño en suite con bañera",
+      "fuego": "Chimenea de leña", "cafe": "Cafetera Nespresso",
+      "rasgos": ["banera", "lena", "dos"], "foto": "laguna-salon"
+    },
+    {
+      "id": "forno", "casa": "laguna", "nombre": "El Forno",
+      "que": "Debe su nombre al horno de piedra tradicional que conserva dentro. Rústico con toques actuales, para parejas.",
+      "camas": [135], "plazas": 2, "plazasConfirmadas": false, "bano": "Baño en suite con bañera",
+      "fuego": null, "cafe": "Cafetera Dolce Gusto", "extra": "Secador y plancha de pelo",
+      "rasgos": ["banera", "dos"], "foto": "forno-comedor"
+    },
+    {
+      "id": "bogadeiro", "casa": "laguna", "nombre": "El Bogadeiro",
+      "que": "Estudio con salida directa al jardín, de decoración rústica. El único que admite mascota.",
+      "camas": [135], "plazas": 2, "plazasConfirmadas": false, "bano": "Baño con ducha",
+      "fuego": "Chimenea de leña", "cafe": "Cafetera Nespresso",
+      "rasgos": ["perro", "lena", "jardin", "estudio", "dos"], "foto": "bogadeiro-salon"
+    },
+    {
+      "id": "rueda", "casa": "laguna", "nombre": "La Rueda",
+      "que": "Estudio diáfano y muy luminoso, con entrada independiente y un jardincito con vistas.",
+      "camas": [135], "plazas": 2, "plazasConfirmadas": false, "bano": "Baño con ducha",
+      "fuego": "Chimenea de leña", "cafe": "Cafetera Nespresso",
+      "rasgos": ["lena", "jardin", "estudio", "dos"], "foto": "rueda-salon"
+    },
+    {
+      "id": "toya", "casa": "fontan", "nombre": "La Toya",
+      "que": "Abuhardillado y en dos alturas: paredes de piedra y techos de madera.",
+      "camas": [135, 135], "plazas": 4, "plazasConfirmadas": false, "bano": "Baño con ducha",
+      "fuego": "Chimenea de leña", "cafe": "Cafetera Nespresso",
+      "plantas": ["Abajo: dormitorio con cama de 135 y baño con ducha", "Arriba: dormitorio con cama de 135 y rincón de lectura"],
+      "rasgos": ["cuatro", "lena", "alturas"], "foto": "toya-salon"
+    },
+    {
+      "id": "regueiro", "casa": "fontan", "nombre": "El Regueiro",
+      "que": "En el antiguo establo: una sola planta, todo a mano y salida directa al jardín.",
+      "camas": [135], "sofacama": true, "plazas": 4, "plazasConfirmadas": false, "bano": "Baño con ducha",
+      "fuego": "Chimenea de leña", "cafe": "Cafetera Nespresso",
+      "plantas": ["Salón con sofá cama", "Dormitorio con cama de 135"],
+      "rasgos": ["cuatro", "lena", "jardin"], "foto": "regueiro-dormitorio"
+    },
+    {
+      "id": "cabano", "casa": "fontan", "nombre": "El Cabano",
+      "que": "Estudio diáfano inspirado en una antigua cabaña, pensado para parejas.",
+      "camas": [135], "camasConfirmadas": false, "plazas": 2, "plazasConfirmadas": false, "bano": "Baño con ducha",
+      "fuego": "Chimenea de pellets", "cafe": null,
+      "rasgos": ["estudio", "dos"], "foto": "cabano-dormitorio",
+      "nota": "Según su motor, es el único que admite una sola noche de domingo a jueves, y no tiene cuna."
+    },
+    {
+      "id": "plata", "casa": "fontan", "nombre": "La Plata",
+      "que": "Dúplex abuhardillado con pontones de madera vista, pensado para familias.",
+      "camas": [135, 135], "plazas": 4, "plazasConfirmadas": false, "bano": "Baño",
+      "fuego": "Chimenea de leña", "cafe": null,
+      "plantas": ["Abajo: cocina, salón, dormitorio con cama de 135 y baño", "Arriba: dormitorio con cama de 135 y rincón de lectura"],
+      "rasgos": ["cuatro", "lena", "alturas"], "foto": "plata-salon"
+    }
+  ],
+  "elector": [
+    { "id": "perro", "texto": "Con perro", "icono": "pata" },
+    { "id": "cuatro", "texto": "Para cuatro", "icono": "personas" },
+    { "id": "banera", "texto": "Con bañera", "icono": "banera" },
+    { "id": "lena", "texto": "Chimenea de leña", "icono": "fuego" },
+    { "id": "jardin", "texto": "Salida al jardín", "icono": "jardin" },
+    { "id": "alturas", "texto": "Dos alturas", "icono": "escalera" },
+    { "id": "estudio", "texto": "Estudio para dos", "icono": "estudio" }
+  ],
+  "jacuzzi": {
+    "grados": 38, "cuantos": 2, "minutos": 60,
+    "precios": [{ "que": "Solo jacuzzi", "euros": 45 }, { "que": "Con cava o sidra achampanada", "euros": 55 }],
+    "turnos": [{ "nombre": "Mañana", "de": "11:00", "a": "12:00" }, { "nombre": "Tarde", "de": "16:00", "a": "17:00" }, { "nombre": "Noche", "de": "21:00", "a": "22:00" }],
+    "cerrado": [7, 8],
+    "normas": ["Mínimo 2 personas", "Solo adultos", "Ducha antes", "Pelo recogido", "Sin fumar", "No es una piscina"],
+    "reserva": "Con 24 horas de antelación como mínimo: se calienta durante 12 horas, así que se paga aunque no se use. Se añade al reservar o allí mismo, si hay turno libre."
+  },
+  "extras": [
+    { "id": "desayuno", "nombre": "Desayuno campero", "euros": 19.5, "unidad": "la cesta para dos", "foto": "cesta-desayuno",
+      "detalle": "Te lo llevan a la puerta del apartamento en una cesta.",
+      "lleva": ["Termo con café", "Leche", "Zumo de naranja natural", "Tostadas de pan", "Tablita de jamón serrano", "Tomate natural rallado", "Aceite de oliva virgen extra", "Dos piezas de fruta", "Bizcocho", "Mantequilla", "Mermelada", "Miel", "Cacao soluble"] },
+    { "id": "romantico", "nombre": "Pack romántico", "euros": 39, "unidad": "una vez", "foto": "pack-romantico",
+      "lleva": ["Velas led", "Pétalos de rosa", "Botella de cava", "Caja de bombones"] },
+    { "id": "cumple", "nombre": "Pack cumpleaños", "euros": 30, "unidad": "una vez", "foto": "pack-cumple",
+      "lleva": ["Globos personalizados", "Botella de cava", "Bombones"] },
+    { "id": "lena", "nombre": "Cesta de leña", "euros": 12, "unidad": "la cesta", "foto": "cesta-lena", "desde": "10-01", "hasta": "05-01",
+      "detalle": "Para la chimenea. Del 1 de octubre al 1 de mayo." },
+    { "id": "mascota", "nombre": "Mascota", "euros": 15, "unidad": "la noche", "foto": null,
+      "detalle": "Cama, comedero y bebedero. Una por reserva y solo en El Bogadeiro. Fianza de 100 € en efectivo a la llegada, que se devuelve al salir." },
+    { "id": "bono", "nombre": "Bono regalo", "euros": null, "foto": null,
+      "detalle": "Una escapada para regalar: «Slowlife», romántica, en familia o relax. Vale un año, en temporada baja.",
+      "lleva": [] }
+  ],
+  "condiciones": {
+    "entrada": "17:00", "entradaHasta": "22:00", "salida": "12:00",
+    "minimos": ["Fines de semana: 2 noches", "Puentes: completos", "De domingo a jueves en temporada baja: 1 noche, reservando en línea"],
+    "alta": "Semana Santa (con el fin de semana anterior), puente de mayo, verano (de mediados de junio a la primera semana de septiembre), el Pilar, la Constitución y Navidad (del 20 de diciembre al 6 de enero).",
+    "cancelacion": [
+      { "cuando": "Más de 15 días antes", "que": "Se devuelve todo menos los gastos de gestión." },
+      { "cuando": "Entre 7 y 15 días antes", "que": "30 % (por confirmar si es lo que se devuelve o lo que se pierde)." },
+      { "cuando": "Menos de 7 días antes", "que": "Sin devolución." }
+    ],
+    "normas": ["Cuna de viaje gratis, bajo petición", "Se fuma fuera, nunca dentro", "Mascota: solo en El Bogadeiro"],
+    "pago": "Visa, Mastercard y Bizum."
+  },
+  "libro": [
+    { "firma": "Calzado", "fecha": "01/02/2025", "texto": "Es un apartamento muy acogedor, en las fotos parece más grande, pero es perfecto para dos personas y que haga calor, sobre todo en estas fechas. La ubicación es increíble, un pueblo muy rural. Los dueños son encantadores y muy muy atentos." },
+    { "firma": "Liliana", "fecha": "04/01/2025", "texto": "Casa completa e muito acolhedora.", "idioma": "pt" },
+    { "firma": "Belén", "fecha": "08/12/2024", "texto": "El apartamento es muy acogedor, todo estaba limpio. Muy bien ubicado. Fuimos en el puente de diciembre que hacía mucho frío y todo genial, la calefacción funcionaba muy bien (que es lo que me importa cuando viajo en estas fechas). Muy contentos, el propietario fue muy amable dándonos consejos del tiempo y qué hacer." },
+    { "firma": "María", "fecha": "19/09/2024", "texto": "El apartamento está en un entorno precioso. Es pequeño, pero tiene de todo lo necesario y es muy cómodo. Los anfitriones Plácido y Selene son unos anfitriones estupendos, Plácido nos recibió y nos explicó todo lo necesario." },
+    { "firma": "Miguel", "fecha": "31/08/2024", "texto": "El apartamento en sí, pequeño pero muy bien aprovechado, decorado con mucho gusto y, algo no demasiado habitual, muy bien equipada la cocina: cafeteras italiana y de cápsula, microondas..." },
+    { "firma": "Jordi", "fecha": "30/07/2024", "texto": "Apartamento muy acogedor y bien ubicado." },
+    { "firma": "Esther", "fecha": "19/05/2024", "texto": "Los dueños fueron súper atentos, y nos recomendaron súper bien sitios para ver y comer, repetiremos seguro. Gracias por todo." },
+    { "firma": "Ruth", "fecha": "05/04/2024", "texto": "El desayuno estaba rico y en cantidad suficiente. Me gustó que hubiera productos típicos de la zona." },
+    { "firma": "Cristiane", "fecha": "17/12/2023", "texto": "Um lugar lindo para conhecer. Ótimo para descansar e desfrutar da paz da natureza.", "idioma": "pt" }
+  ],
+  "fauna": "Somiedo es uno de los mejores sitios de la Cordillera Cantábrica para ver el hábitat del oso pardo, y en el camino es fácil ver rebecos, corzos y rapaces."
+}

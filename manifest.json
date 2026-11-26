@@ -1,0 +1,21 @@
+{
+ "name": "La Laguna Somiedo · Apartamentos rurales",
+ "short_name": "La Laguna Somiedo",
+ "lang": "es",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#F1F0EA",
+ "theme_color": "#F1F0EA",
+ "icons": [
+  {
+   "src": "marca/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "marca/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

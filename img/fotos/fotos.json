@@ -1,0 +1,926 @@
+[
+ {
+  "nombre": "casa-laguna",
+  "origen": "Exterior-La-Laguna-primavera.jpeg",
+  "apto": "casas",
+  "estancia": "fuera",
+  "alt": "La casa de La Laguna en primavera: planta baja de piedra, corredor de madera en el piso de arriba, el jardín con mesas de merendero y la montaña de roca detrás",
+  "ancho": 1440,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1440
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "casa-fontan",
+  "origen": "Exterior-La-Casina-del-Fontan-primavera.jpeg",
+  "apto": "casas",
+  "estancia": "fuera",
+  "alt": "La Casina del Fontán: casa de piedra con el piso de arriba pintado de rojo, el rótulo de los apartamentos y su escalera exterior, con el valle y las montañas al fondo",
+  "ancho": 1440,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1440
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "casa-laguna-nieve",
+  "origen": "Exterior-La-Laguna-Somiedo-con-nieve.jpeg",
+  "apto": "casas",
+  "estancia": "fuera",
+  "alt": "La casa de La Laguna con el jardín nevado y la montaña blanca detrás",
+  "ancho": 900,
+  "alto": 1600,
+  "anchos": [
+   800,
+   900
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "patio",
+  "origen": "Patio.jpeg",
+  "apto": "casas",
+  "estancia": "fuera",
+  "alt": "El jardín de La Laguna: césped, mesas de madera y el corredor de la casa",
+  "ancho": 1200,
+  "alto": 1600,
+  "anchos": [
+   800,
+   1200
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "jacuzzi-pareja",
+  "origen": "Jacuzzi-pareja-invierno.jpeg",
+  "apto": "jacuzzi",
+  "estancia": "fuera",
+  "alt": "Una pareja en el jacuzzi exterior, humeante, con el jardín nevado y las montañas al sol",
+  "ancho": 1440,
+  "alto": 1795,
+  "anchos": [
+   800,
+   1440
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "jacuzzi-nieve",
+  "origen": "jacuzzi-con-nieve.jpeg",
+  "apto": "jacuzzi",
+  "estancia": "fuera",
+  "alt": "El jacuzzi de madera cubierto de nieve en el jardín, con el valle blanco detrás",
+  "ancho": 1440,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1440
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "jacuzzi-fontan",
+  "origen": "Jacuzzi_CasinaDelFontan.jpeg",
+  "apto": "jacuzzi",
+  "estancia": "fuera",
+  "alt": "El jacuzzi redondo de madera de La Casina del Fontán, con vapor, en un día de nieve",
+  "ancho": 1024,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1024
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "jacuzzi-verano",
+  "origen": "Jacuzzi-La-Laguna-Somiedo-e1701944621220.jpg",
+  "apto": "jacuzzi",
+  "estancia": "fuera",
+  "alt": "El jacuzzi de La Laguna en el jardín, con el pico al fondo y el cielo azul",
+  "ancho": 1549,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1549
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "desayuno",
+  "origen": "Desayuno-Laguna-Somiedo-scaled.jpg",
+  "apto": "extras",
+  "estancia": "extras",
+  "alt": "El desayuno campero servido en una mesa de mantel de cuadros: zumo de naranja, leche, fruta y bizcocho",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "cesta-desayuno",
+  "origen": "Cesta-desayuno.jpeg",
+  "apto": "extras",
+  "estancia": "extras",
+  "alt": "La cesta del desayuno delante de la chimenea encendida: zumo, café, leche, mermelada y bizcocho",
+  "ancho": 1440,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1440
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "pack-romantico",
+  "origen": "Pack-romantico.jpeg",
+  "apto": "extras",
+  "estancia": "extras",
+  "alt": "Una cama con un corazón de pétalos de rosa y una caja de bombones",
+  "ancho": 1200,
+  "alto": 1600,
+  "anchos": [
+   800,
+   1200
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "pack-cumple",
+  "origen": "Pack_cumpleanos.jpeg",
+  "apto": "extras",
+  "estancia": "extras",
+  "alt": "Globos de cumpleaños, un corazón y una tarjeta de felicitación sobre la cama",
+  "ancho": 960,
+  "alto": 1280,
+  "anchos": [
+   800,
+   960
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "cesta-lena",
+  "origen": "Cesta-lena.jpeg",
+  "apto": "extras",
+  "estancia": "extras",
+  "alt": "Una cesta de mimbre llena de leños",
+  "ancho": 1024,
+  "alto": 1024,
+  "anchos": [
+   800,
+   1024
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "chimenea",
+  "origen": "Chimenea-La-Laguna.jpeg",
+  "apto": "extras",
+  "estancia": "extras",
+  "alt": "La chimenea de leña encendida delante de una pared de piedra",
+  "ancho": 1600,
+  "alto": 900,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "laguna-salon",
+  "origen": "La-Laguna_DSF0658-scaled.jpg",
+  "apto": "laguna",
+  "estancia": "salon",
+  "alt": "Salón de La Laguna: pared de piedra, chimenea de leña, sofá y la ventana",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "laguna-salon-2",
+  "origen": "La-Laguna_DSF0652-scaled.jpg",
+  "apto": "laguna",
+  "estancia": "salon",
+  "alt": "El sofá de La Laguna junto a la pared de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "laguna-cocina",
+  "origen": "La-Laguna_DSF0654-scaled.jpg",
+  "apto": "laguna",
+  "estancia": "cocina",
+  "alt": "La cocina de La Laguna, con el reloj de pared y la vitrocerámica",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "laguna-dormitorio",
+  "origen": "La-Laguna_DSF0636-scaled.jpg",
+  "apto": "laguna",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio de La Laguna: cama de 135 con cabecero blanco y pared de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "laguna-dormitorio-2",
+  "origen": "La-Laguna_DSF0641-scaled.jpg",
+  "apto": "laguna",
+  "estancia": "dormitorio",
+  "alt": "La cama de La Laguna, con la puerta del baño al lado",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "laguna-bano",
+  "origen": "La-Laguna_DSF0637-scaled.jpg",
+  "apto": "laguna",
+  "estancia": "bano",
+  "alt": "Baño de La Laguna, con lavabo y pared de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "laguna-detalle",
+  "origen": "La-Laguna-DSCF0302-scaled.jpg",
+  "apto": "laguna",
+  "estancia": "detalle",
+  "alt": "Los jabones Rituals junto a una planta en la ventana de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-comedor",
+  "origen": "El-Forno_DSF0743-scaled.jpg",
+  "apto": "forno",
+  "estancia": "salon",
+  "alt": "La mesa de El Forno puesta delante del horno de piedra con su puerta de madera",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-salon",
+  "origen": "El-Forno_DSF0750-scaled.jpg",
+  "apto": "forno",
+  "estancia": "salon",
+  "alt": "Cocina y salón de El Forno: mesa redonda, televisión y el horno antiguo al fondo",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-salon-2",
+  "origen": "El-Forno_DSF0757-scaled.jpg",
+  "apto": "forno",
+  "estancia": "salon",
+  "alt": "El sofá de El Forno bajo el reloj de pared",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-salon-3",
+  "origen": "El-Forno_DSF0735-scaled.jpg",
+  "apto": "forno",
+  "estancia": "salon",
+  "alt": "Rincón del salón de El Forno con mueble de ratán y lámpara",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-cocina",
+  "origen": "El-Forno_DSF0765-scaled.jpg",
+  "apto": "forno",
+  "estancia": "cocina",
+  "alt": "La cocina de El Forno, con la puerta de madera del horno de piedra al lado",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-cocina-2",
+  "origen": "El-Forno_DSF0671-scaled.jpg",
+  "apto": "forno",
+  "estancia": "cocina",
+  "alt": "Cocina y mesa de El Forno con el horno de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-dormitorio",
+  "origen": "El-Forno_DSF0679-scaled.jpg",
+  "apto": "forno",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio de El Forno: cama de 135 con cabecero de forja y techo de vigas de madera",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-dormitorio-2",
+  "origen": "El-Forno_DSF0774-scaled.jpg",
+  "apto": "forno",
+  "estancia": "dormitorio",
+  "alt": "La cama de El Forno con un perchero de madera al lado",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-bano",
+  "origen": "El-Forno_DSF0684-scaled.jpg",
+  "apto": "forno",
+  "estancia": "bano",
+  "alt": "El baño de El Forno, con bañera y ventana de madera",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "forno-detalle",
+  "origen": "El-Forno_DSF0723-scaled.jpg",
+  "apto": "forno",
+  "estancia": "detalle",
+  "alt": "Los jabones Rituals en la repisa de la ventana",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "bogadeiro-salon",
+  "origen": "El-Bogadeiro_DSF0618-scaled.jpg",
+  "apto": "bogadeiro",
+  "estancia": "salon",
+  "alt": "Salón de El Bogadeiro: sofá gris, barra con taburetes, chimenea de leña y pared de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "bogadeiro-salon-2",
+  "origen": "El-Bogadeiro_DSF0563-scaled.jpg",
+  "apto": "bogadeiro",
+  "estancia": "salon",
+  "alt": "El salón de El Bogadeiro con techo de madera y la chimenea en la esquina",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "bogadeiro-ventana",
+  "origen": "El-Bogadeiro_DSF0593-scaled.jpg",
+  "apto": "bogadeiro",
+  "estancia": "salon",
+  "alt": "Mesa para dos junto a la ventana abierta de El Bogadeiro, con el prado y la montaña fuera",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "bogadeiro-cocina",
+  "origen": "El-Bogadeiro_DSF0581-scaled.jpg",
+  "apto": "bogadeiro",
+  "estancia": "cocina",
+  "alt": "La cocina de El Bogadeiro, de madera, con microondas y reloj",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "bogadeiro-cocina-2",
+  "origen": "El-Bogadeiro_DSF0608-scaled.jpg",
+  "apto": "bogadeiro",
+  "estancia": "cocina",
+  "alt": "La cocina y la entrada de El Bogadeiro, con techo de madera",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "bogadeiro-dormitorio",
+  "origen": "El-Bogadeiro_DSF0578-scaled.jpg",
+  "apto": "bogadeiro",
+  "estancia": "dormitorio",
+  "alt": "La cama de El Bogadeiro, con cabecero blanco acolchado y pared de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "bogadeiro-dormitorio-2",
+  "origen": "El-Bogadeiro-DSCF0296-scaled.jpg",
+  "apto": "bogadeiro",
+  "estancia": "dormitorio",
+  "alt": "Detalle de la cama de El Bogadeiro con cojines negros y blancos",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "bogadeiro-bano",
+  "origen": "El-Bogadeiro_DSF0559-scaled.jpg",
+  "apto": "bogadeiro",
+  "estancia": "bano",
+  "alt": "Baño de El Bogadeiro, con ducha de mampara y papel pintado de hojas",
+  "ancho": 1920,
+  "alto": 1279,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "bogadeiro-detalle",
+  "origen": "El-Bogadeiro_DSF0602-scaled.jpg",
+  "apto": "bogadeiro",
+  "estancia": "detalle",
+  "alt": "La ventana de madera de El Bogadeiro abierta al prado y a la montaña",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "rueda-salon",
+  "origen": "La-Rueda_DSF0804-scaled.jpg",
+  "apto": "rueda",
+  "estancia": "salon",
+  "alt": "Salón de La Rueda: sofá con cojines mostaza, chimenea de leña y pared de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "rueda-salon-2",
+  "origen": "La-Rueda_DSF0790-scaled.jpg",
+  "apto": "rueda",
+  "estancia": "salon",
+  "alt": "Estudio diáfano de La Rueda: chimenea, butaca, mesa redonda y dos ventanas",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "rueda-cocina",
+  "origen": "La-Rueda_DSF0814-scaled.jpg",
+  "apto": "rueda",
+  "estancia": "cocina",
+  "alt": "La cocina de La Rueda bajo la pared de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "rueda-dormitorio",
+  "origen": "La-Rueda_DSF0807-scaled.jpg",
+  "apto": "rueda",
+  "estancia": "dormitorio",
+  "alt": "La cama de La Rueda con techo de vigas y la puerta del baño al fondo",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "rueda-dormitorio-2",
+  "origen": "La-Rueda_DSF0802-scaled.jpg",
+  "apto": "rueda",
+  "estancia": "dormitorio",
+  "alt": "La cama de La Rueda junto a la pared de piedra",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "rueda-bano",
+  "origen": "La-Rueda_DSF0811-scaled.jpg",
+  "apto": "rueda",
+  "estancia": "bano",
+  "alt": "El baño de La Rueda, con ducha, espejo redondo y papel de flores azules",
+  "ancho": 1920,
+  "alto": 1280,
+  "anchos": [
+   800,
+   1600
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "toya-salon",
+  "origen": "APARTAMENTOS-FONTAN00144.jpg",
+  "apto": "toya",
+  "estancia": "salon",
+  "alt": "La Toya: la mesa de madera bajo la escalera que sube a la planta de arriba",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "toya-comedor",
+  "origen": "APARTAMENTOS-FONTAN00160.jpg",
+  "apto": "toya",
+  "estancia": "salon",
+  "alt": "La mesa de La Toya con un frutero y un reloj dorado en la pared",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "toya-dormitorio",
+  "origen": "APARTAMENTOS-FONTAN00150-scaled.jpg",
+  "apto": "toya",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio abuhardillado de La Toya, con vigas de madera y cama de forja",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "toya-dormitorio-2",
+  "origen": "APARTAMENTOS-FONTAN00141.jpg",
+  "apto": "toya",
+  "estancia": "dormitorio",
+  "alt": "Cama de forja de La Toya con toallas enrolladas y pared de piedra",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "toya-detalle",
+  "origen": "APARTAMENTOS-FONTAN00156.jpg",
+  "apto": "toya",
+  "estancia": "detalle",
+  "alt": "Toallas enrolladas con un lazo sobre la cama de La Toya",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "regueiro-dormitorio",
+  "origen": "El-Regeiro.jpg",
+  "apto": "regueiro",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio de El Regueiro: cama de forja, lámpara de alambre y pared de piedra",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "regueiro-dormitorio-2",
+  "origen": "El-Regeiro1.jpg",
+  "apto": "regueiro",
+  "estancia": "dormitorio",
+  "alt": "La cama de El Regueiro vista de lado, con el sillón al fondo",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "regueiro-salon",
+  "origen": "APARTAMENTOS-FONTAN00222.jpg",
+  "apto": "regueiro",
+  "estancia": "salon",
+  "alt": "Rincón de El Regueiro con un sillón negro bajo la pared de piedra",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "regueiro-bano",
+  "origen": "APARTAMENTOS-FONTAN00241.jpg",
+  "apto": "regueiro",
+  "estancia": "bano",
+  "alt": "Baño de El Regueiro, con ducha y lavabo de pie",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "regueiro-cocina",
+  "origen": "APARTAMENTOS-FONTAN00218.jpg",
+  "apto": "regueiro",
+  "estancia": "cocina",
+  "alt": "La cafetera de cápsulas de El Regueiro con su torre de cápsulas",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "regueiro-detalle",
+  "origen": "APARTAMENTOS-FONTAN00234.jpg",
+  "apto": "regueiro",
+  "estancia": "detalle",
+  "alt": "El dormitorio de El Regueiro reflejado en un espejo de sol dorado",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "cabano-dormitorio",
+  "origen": "APARTAMENTOS-FONTAN00101.jpg",
+  "apto": "cabano",
+  "estancia": "dormitorio",
+  "alt": "La cama de El Cabano bajo la pared de piedra y la ventana pequeña",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "cabano-dormitorio-2",
+  "origen": "APARTAMENTOS-FONTAN00111.jpg",
+  "apto": "cabano",
+  "estancia": "dormitorio",
+  "alt": "Detalle de la cama de El Cabano con cojines de punto",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "cabano-cocina",
+  "origen": "APARTAMENTOS-FONTAN00120.jpg",
+  "apto": "cabano",
+  "estancia": "cocina",
+  "alt": "La cocina de El Cabano entre paredes de piedra y techo de vigas",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "cabano-detalle",
+  "origen": "APARTAMENTOS-FONTAN00106-1.jpg",
+  "apto": "cabano",
+  "estancia": "detalle",
+  "alt": "Una alacena de madera con tarros, tostador y exprimidor",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "cabano-detalle-2",
+  "origen": "APARTAMENTOS-FONTAN00110.jpg",
+  "apto": "cabano",
+  "estancia": "detalle",
+  "alt": "Toallas enrolladas con lazo sobre la colcha de El Cabano",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "plata-salon",
+  "origen": "APARTAMENTOS-FONTAN00038.jpg",
+  "apto": "plata",
+  "estancia": "salon",
+  "alt": "La Plata: salón a doble altura con vigas, escalera de madera y la galería de arriba",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "plata-dormitorio",
+  "origen": "APARTAMENTOS-FONTAN00042.jpg",
+  "apto": "plata",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio de La Plata con cama de madera y pared de piedra",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "plata-dormitorio-2",
+  "origen": "APARTAMENTOS-FONTAN00058-1.jpg",
+  "apto": "plata",
+  "estancia": "dormitorio",
+  "alt": "El otro dormitorio de La Plata, bajo la pared de piedra",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ },
+ {
+  "nombre": "plata-detalle",
+  "origen": "APARTAMENTOS-FONTAN00088.jpg",
+  "apto": "plata",
+  "estancia": "detalle",
+  "alt": "Un aparador de madera con flores secas bajo la ventana de La Plata",
+  "ancho": 1280,
+  "alto": 1920,
+  "anchos": [
+   800,
+   1280
+  ],
+  "avif": true
+ }
+]
